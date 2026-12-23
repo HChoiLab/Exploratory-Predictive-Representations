@@ -75,3 +75,7 @@ python -m experiments.train_mouse_data \
 ```
 
 Replace `B5` with the desired recording identifier.
+
+## License 
+
+All source code is available under the MIT License. You can freely use and modify the code, without warranty, so long as you provide attribution to the authors. See [LICENSE](LICENSE) for the full License text. 
