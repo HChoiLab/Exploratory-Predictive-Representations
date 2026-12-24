@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "Exploratory Experience Shapes the Geometry of Predictive Representations"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - given-names: Kseniia
+    family-names: Shilova
+  - given-names: Abdelrahman
+    family-names: Sharafeldin
+  - given-names: Advay
+    family-names: Balakrishnan
+  - given-names: Hannah
+    family-names: Choi
+repository-code: "https://github.com/HChoiLab/Exploratory-Predictive-Representations"
